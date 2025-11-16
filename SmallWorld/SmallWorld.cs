@@ -20,8 +20,8 @@ namespace SmallWorld
 
         public void Start()
         {
-            var points = this.csvManager.GetPoints(ConfigurationManager.AppSettings["CSVPath"]);
-            var closestPoints = smallWorldService.GetClosestPoints(points);
+            var pointers = this.csvManager.GetPoints(ConfigurationManager.AppSettings["CSVPath"]);
+            var closestPoints = smallWorldService.GetClosestPoints(pointers);
             DisplayClosestPoints(closestPoints);
         }
 
